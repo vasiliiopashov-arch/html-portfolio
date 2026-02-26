@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Портфолио с видео</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        .container {
+            background-color: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #333;
+        }
+        .video-section {
+            margin: 20px 0;
+        }
+        video {
+            width: 100%;
+            max-width: 100%;
+            border-radius: 8px;
+        }
+        iframe {
+            width: 100%;
+            height: 400px;
+            border-radius: 8px;
+            border: none;
+        }
+        a {
+            color: #0066cc;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Портфолио - видео проекты</h1>
+        
+        <div class="video-section">
+            <h2>Встроенное видео с YouTube</h2>
+            <p>Пример встроивания видео с YouTube:</p>
+            <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" 
+                    allowfullscreen></iframe>
+        </div>
+        
+        <div class="video-section">
+            <h2>Ссылка на видеофайл</h2>
+            <p>Для добавления своего видеофайла:</p>
+            <p><a href="./videos/myvideos.mp4" target="_blank">Скачать видео</a></p>
+            <p><em>Положите видео файлы в папку /videos/</em></p>
+        </div>
+        
+        <div class="video-section">
+            <h2>Воспроизведение локального видео</h2>
+            <p>HTML тег для встраивания видео:</p>
+            <pre>&lt;video width="100%" controls&gt;
+  &lt;source src="./videos/video.mp4" type="video/mp4"&gt;
+  Ваш браузер не поддерживает видео.
+&lt;/video&gt;</pre>
+        </div>
+    </div>
+</body>
+</html>
